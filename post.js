@@ -47,4 +47,4 @@ async function main() {
   console.log('Posted:', text, images);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });; process.exit(1); });
+main().catch(e => { console.error(e); process.exit(1); });
